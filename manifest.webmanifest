@@ -1,0 +1,16 @@
+{
+  "name": "쾌변을 위해",
+  "short_name": "쾌변을 위해",
+  "description": "먹은 음식 사진으로 언제 신호가 올지 알려 주는 재미용 예보",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#8a5a2b",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
